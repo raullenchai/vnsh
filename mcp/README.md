@@ -1,4 +1,6 @@
 # vnsh-mcp
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-raullenchai-vnsh-562ad421/badge.svg)](https://www.tensorblock.co/mcp/servers/github-raullenchai-vnsh-562ad421)
+
 
 MCP server for [vnsh](https://vnsh.dev) — **portable workspaces for AI agents**.
 
